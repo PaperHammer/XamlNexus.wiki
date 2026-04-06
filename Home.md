@@ -1,4 +1,4 @@
-# Welcome to the XamlNexus Wiki 👋
+# Welcome to the XamlNexus Wiki
 
 ## 🌐 Overview | 项目简介
 
