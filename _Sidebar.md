@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Install XamlNexus](https://github.com/PaperHammer/XamlNexus/wiki/Install-Guide)
+* [Install and Usage](https://github.com/PaperHammer/XamlNexus/wiki/Install-Guide)
 
 ## Templates
 
