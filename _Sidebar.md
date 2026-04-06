@@ -4,7 +4,6 @@
 
 ## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Submit an issue](https://github.com/PaperHammer/XamlNexus/issues)
 * [Open a pull request](https://github.com/PaperHammer/XamlNexus/pulls)
 
