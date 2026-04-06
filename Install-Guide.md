@@ -10,11 +10,9 @@ dotnet tool install --global XamlNexus
 
 **Usage：**
 
+> _Use the CLI to generate your first project. Launch the interactive scaffolder and follow the instructions step by step._
 ```
-# Launch the interactive scaffolder
 xamlnexus
-
-# Then, follow the instructions step by step
 ```
 
 **Update：**
