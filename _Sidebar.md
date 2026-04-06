@@ -5,7 +5,7 @@
 ## Templates
 
 * [Winui3](https://github.com/PaperHammer/XamlNexus/wiki/Template%E2%80%90Winui3)
-* [Wpf + Winui3](https://github.com/PaperHammer/XamlNexus/wiki/Template-Wpf+Winui3)
+* [Wpf + Winui3](https://github.com/PaperHammer/XamlNexus/wiki/Template-Wpf-Winui3)
 
 ## Communication
 
