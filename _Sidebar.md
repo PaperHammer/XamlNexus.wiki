@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Install XamlNexus](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Install XamlNexus](https://github.com/PaperHammer/XamlNexus/wiki/Install-Guide)
 
 ## Communication
 
