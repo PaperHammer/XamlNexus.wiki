@@ -25,14 +25,3 @@ This wiki provides detailed guidance on how to use and understand XamlNexus, inc
 ### 🧩 Key Usage Patterns | 关键使用方式
 - How to use generated templates and extend them  
 - 模板的使用方式及扩展实践  
-
----
-
-## 🚀 Getting Started | 快速开始
-
-Use the CLI to generate your first project:
-
-使用 CLI 快速创建你的第一个项目：
-
-```bash
-xamlnexus
