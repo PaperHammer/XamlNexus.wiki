@@ -1,17 +1,28 @@
-## Getting Started
+## Language / 语言
 
-* [Install and Usage](https://github.com/PaperHammer/XamlNexus/wiki/Install-Guide)
+- [English](Home)
+- [简体中文](Home.zh-CN)
 
-## Templates
+## Getting started / 入门
 
-* [Winui3](https://github.com/PaperHammer/XamlNexus/wiki/Template%E2%80%90Winui3)
-* [Wpf + Winui3](https://github.com/PaperHammer/XamlNexus/wiki/Template%E2%80%90Wpf-&-Winui3)
+- [Install & first run](Install-Guide) · [中文](Install-Guide.zh-CN)
+- [Quickstart](Quickstart) · [中文](Quickstart.zh-CN)
 
-## Communication
+## Templates / 模板
 
-* [Submit an issue](https://github.com/PaperHammer/XamlNexus/issues)
-* [Open a pull request](https://github.com/PaperHammer/XamlNexus/pulls)
+- [WinUI 3](Template%E2%80%90Winui3) · [中文](Template%E2%80%90Winui3.zh-CN)
+- [WinUI 3 + WPF](Template%E2%80%90Wpf-&-Winui3) · [中文](Template%E2%80%90Wpf-&-Winui3.zh-CN)
 
-## Information
+## Documentation / 文档
 
-* [Change Log](https://github.com/PaperHammer/XamlNexus/releases)
+- [Contents](Documentation) · [中文目录](Documentation.zh-CN)
+- [Introduction](Introduction) · [中文](Introduction.zh-CN)
+- [User guide](User-Guide) · [中文](User-Guide.zh-CN)
+- [Technical guide](Technical-Guide) · [中文](Technical-Guide.zh-CN)
+- [Commands](Commands) · [中文](Commands.zh-CN)
+
+## Community / 社区
+
+- [Issues](https://github.com/PaperHammer/XamlNexus/issues)
+- [Pull requests](https://github.com/PaperHammer/XamlNexus/pulls)
+- [Releases](https://github.com/PaperHammer/XamlNexus/releases)

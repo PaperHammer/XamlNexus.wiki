@@ -1,0 +1,18 @@
+# XamlNexus 文档
+
+[English](Documentation) | [简体中文](Documentation.zh-CN)
+
+XamlNexus 用于生成可运行、可自由修改的 Windows 客户端原型。你可以从快速开始入手，也可以按下面的分类查找技术说明和使用方法。
+
+| 分类 | 内容 | 从这里开始 |
+|---|---|---|
+| 项目介绍 | 定位、预设、能力边界与仓库结构 | [项目介绍](Introduction.zh-CN) |
+| 技术说明 | 整体架构、模块、导航、Recipe 和项目清单 | [技术说明](Technical-Guide.zh-CN) |
+| 用户手册 | 安装、创建、运行、页面、组件与升级排错 | [用户手册](User-Guide.zh-CN) |
+
+## 推荐阅读顺序
+
+- 第一次使用：[快速开始](Quickstart.zh-CN) → [页面开发](Page-Development.zh-CN) → 按需添加组件。
+- 理解项目设计：[产品模型](Product-Model.zh-CN) → [整体架构](Architecture.zh-CN)。
+- 开发自定义能力：[模块生命周期](Module-Lifecycle.zh-CN) → [Recipe 契约](Recipe-Contract.zh-CN) → [变更预览](Change-Plans.zh-CN)。
+- 维护已生成项目：[诊断](Doctor.zh-CN) → [项目升级](Project-Upgrade.zh-CN)。
