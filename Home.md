@@ -17,7 +17,7 @@ XamlNexus is a .NET CLI for creating Windows desktop applications. Choose a pure
 
 3. Press **Ctrl+C** to stop it. Edit `MyApp.MainPanel/MainPage.xaml` or [add a page](Page-Development).
 
-The [Wiki documentation](Documentation) describes the current source and may include features not yet in the published NuGet package. Check `xamlnexus --help` for your installed version.
+The [Wiki documentation](Documentation) describes the 1.0.5 source. Check `xamlnexus --version` and `xamlnexus --help` against your installed tool. If its published package lacks a feature, follow the [quickstart](Quickstart) to build from source.
 
 ## Choose a path
 
@@ -28,6 +28,15 @@ The [Wiki documentation](Documentation) describes the current source and may inc
 | Learn commands, pages, and components | [User guide](User-Guide) |
 | Understand architecture and modules | [Technical documentation](Technical-Guide) |
 | Update an existing project | [Project upgrade](Project-Upgrade) |
+| Explore matching examples and offline source | [Gallery](Gallery) |
+| Build list, details, and form pages | [Page development](Page-Development) · [List template](List-Page) |
+| Handle activation and unsaved work | [Application activation](Application-Activation) · [Navigation guards](Navigation) · [Hybrid shutdown](Hybrid-Close) |
+| Work with AI coding tools | [AI development guidance](AI-Guidance) |
+| Verify persistence and upgrades | [Standalone business sample](BusinessWorkflow) |
+
+The Wiki is maintained in its own Git repository. It documents source capabilities; publishing the official tool follows the [tool release policy](Tool-Release). Generated-app installers and signing are covered separately in [application release setup](Application-Release).
+
+Source links are pinned to [the 1.0.5 source commit](https://github.com/PaperHammer/XamlNexus/commit/965a0e87e51491346895fed0d3b7a943aed0f900); they do not depend on whether `main` has merged the release.
 
 ## Help and contribution
 

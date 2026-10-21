@@ -8,9 +8,11 @@
 |---|---|
 | [整体架构与关键流程](Architecture.zh-CN) | CLI 如何生成项目，两种进程架构如何运行，自动变更如何保护用户代码 |
 | [模块生命周期](Module-Lifecycle.zh-CN) | 服务注册、初始化顺序、页面依赖注入和资源所有权 |
+| [应用激活与单实例](Application-Activation.zh-CN) | 单实例唤醒、业务路由与参数、扩展处理器 |
+| [混合宿主关闭保护](Hybrid-Close.zh-CN) | 宿主退出与重启、UI 取消和进程所有权 |
 | [统一导航接口](Navigation.zh-CN) | 页面注册、标准窗口和自定义导航接入 |
 | [Recipe 契约](Recipe-Contract.zh-CN) | 组件描述、文件计划、项目操作、更新与移除 |
 | [项目清单](Project-Manifest.zh-CN) | 模块来源、文件哈希、生成基线与兼容边界 |
 
 修改核心机制后运行 `dotnet test src/XamlNexus.TemplateTests/XamlNexus.TemplateTests.csproj`。
-涉及生成项目的依赖、模板或构建配置时，再运行[生成项目构建验收脚本](https://github.com/PaperHammer/XamlNexus/blob/main/eng/Test-GeneratedProjects.ps1)。自动化测试检查代码与生成结构；WinUI 构建检查编译结果；GUI 和安装升级需要单独运行验证。
+涉及生成项目的依赖、模板或构建配置时，再运行[生成项目构建验收脚本](https://github.com/PaperHammer/XamlNexus/blob/965a0e87e51491346895fed0d3b7a943aed0f900/eng/Test-GeneratedProjects.ps1)。自动化测试检查代码与生成结构；WinUI 构建检查编译结果；GUI 和安装升级需要单独运行验证。

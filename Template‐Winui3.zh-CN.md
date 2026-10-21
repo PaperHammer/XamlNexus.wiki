@@ -24,7 +24,7 @@ xamlnexus run
 | 导航注册 | `MyApp.UI/Navigation/` |
 | 服务注册 | `MyApp.UI/Modules/` |
 
-使用 `xamlnexus page add Workspace` 生成页面和 ViewModel。它只生成普通页面骨架，不会生成业务查询或表单。[页面开发](Page-Development.zh-CN)介绍生成文件和导航接入。
+使用 `xamlnexus page add Workspace` 生成页面和 ViewModel。默认生成普通页面；使用 `--kind list|details|form` 可生成列表、详情或表单，数据源仍需自行接入业务服务。[页面开发](Page-Development.zh-CN)介绍生成文件和导航接入。
 
 ## 可选能力
 
@@ -35,3 +35,7 @@ xamlnexus add sqlite
 ```
 
 纯 WinUI 可按需使用 `settings`、`sqlite`、`tray`、`updater` 和 `editorconfig`。`updater` 依赖 `settings`，还需自行配置更新源。配置与组件边界见[产品模型](Product-Model.zh-CN)；运行结构见[架构说明](Architecture.zh-CN)。
+
+## 激活与退出
+
+启动参数可打开已注册业务页面；未保存内容通过离开拦截保护，页面同步进入失败会回滚框架导航状态。应用退出等待异步服务清理。详见[应用激活](Application-Activation.zh-CN)、[导航生命周期](Navigation.zh-CN)和[模块清理](Module-Lifecycle.zh-CN)。

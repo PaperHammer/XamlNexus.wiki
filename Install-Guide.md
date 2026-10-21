@@ -13,9 +13,12 @@
 dotnet tool install --global XamlNexus
 xamlnexus --version
 xamlnexus --help
+xamlnexus doctor --environment
 ```
 
 If the command is unavailable in a new terminal, ensure the global .NET tools directory is on your PATH. The published package can lag behind the repository documentation; check the installed help before using a newer command.
+
+This guide describes the 1.0.5 source. `doctor --environment` checks the local environment before project creation; it does not replace building and launching an app. Explore the [Gallery](Gallery), or run `xamlnexus gallery` for the version matching an official tool package.
 
 ## Create and run
 

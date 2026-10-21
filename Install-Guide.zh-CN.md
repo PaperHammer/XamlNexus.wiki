@@ -13,9 +13,12 @@
 dotnet tool install --global XamlNexus
 xamlnexus --version
 xamlnexus --help
+xamlnexus doctor --environment
 ```
 
 如果新终端中找不到命令，请检查全局 .NET 工具目录是否位于 PATH。已发布的 NuGet 包可能晚于仓库文档；使用新命令前先查看本机版本的帮助。
+
+本文对应 1.0.5 源码。`doctor --environment` 可在创建项目前检查本地环境；它不代替构建与启动验收。示例体验见 [Gallery](Gallery)，也可执行 `xamlnexus gallery` 打开正式工具包匹配的版本。
 
 ## 创建并运行
 

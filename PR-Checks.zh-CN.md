@@ -13,7 +13,7 @@
 - 重新打开 PR（`reopened`）。
 - 将草稿标记为可评审（`ready_for_review`）。
 
-默认不因修改标签或描述、直接向 `main` 推送、关闭或合并 PR 而单独触发；不提供手动触发按钮。工作流配置见[源码模板](https://github.com/PaperHammer/XamlNexus/blob/main/src/Templates/Shared/.github/workflows/validate-pull-request.yml)。
+默认不因修改标签或描述、直接向 `main` 推送、关闭或合并 PR 而单独触发；不提供手动触发按钮。工作流配置见[源码模板](https://github.com/PaperHammer/XamlNexus/blob/965a0e87e51491346895fed0d3b7a943aed0f900/src/Templates/Shared/.github/workflows/validate-pull-request.yml)。
 
 流程在 Windows runner 中安装 .NET 8 和 10，从 `eng/publishing/release.json` 读取 `solution`，依次执行：
 

@@ -34,3 +34,7 @@ xamlnexus add sqlite --dry-run
 ```
 
 See [page development](Page-Development), [SQLite](SQLite), and the [architecture guide](Architecture).
+
+## Secondary activation and guarded shutdown
+
+Subsequent launches forward arguments to the running host and then to UI business navigation. Shutdown or restart waits for UI approval and exit; canceling close retains the host and edits. A queue receipt does not mean a business operation has completed. See [application activation](Application-Activation), [hybrid close protection](Hybrid-Close), and [module cleanup](Module-Lifecycle).

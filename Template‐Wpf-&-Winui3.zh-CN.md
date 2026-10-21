@@ -34,3 +34,7 @@ xamlnexus add sqlite --dry-run
 ```
 
 继续阅读[页面开发](Page-Development.zh-CN)、[SQLite](SQLite.zh-CN)和[架构说明](Architecture.zh-CN)。
+
+## 二次激活与关闭保护
+
+再次启动时，宿主把参数转交给已有实例，再投递到 UI 的业务导航；关闭或重启需等待 UI 同意并退出，取消关闭会保留宿主和编辑内容。队列回执不等于业务操作已完成。详见[应用激活](Application-Activation.zh-CN)、[混合关闭保护](Hybrid-Close.zh-CN)和[模块清理](Module-Lifecycle.zh-CN)。

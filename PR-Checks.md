@@ -13,7 +13,7 @@ Generated projects include `.github/workflows/validate-pull-request.yml`, named 
 - `reopened`;
 - `ready_for_review`, when a draft becomes ready for review.
 
-Label or description edits, direct pushes to `main`, and closing or merging a PR do not independently trigger it. There is no manual dispatch trigger. See the [workflow template](https://github.com/PaperHammer/XamlNexus/blob/main/src/Templates/Shared/.github/workflows/validate-pull-request.yml).
+Label or description edits, direct pushes to `main`, and closing or merging a PR do not independently trigger it. There is no manual dispatch trigger. See the [workflow template](https://github.com/PaperHammer/XamlNexus/blob/965a0e87e51491346895fed0d3b7a943aed0f900/src/Templates/Shared/.github/workflows/validate-pull-request.yml).
 
 A Windows runner installs .NET 8 and 10, reads `solution` from `eng/publishing/release.json`, and runs these steps in order:
 

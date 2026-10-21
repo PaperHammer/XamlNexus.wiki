@@ -7,6 +7,7 @@
 1. [Quickstart](Quickstart): install → create → run → edit the home page → add pages → add components.
 2. [Page development](Page-Development): ordinary Pages, ViewModels, dependency injection, and page lifecycle.
 3. [Settings](Settings) and [localization](Localization): persistence, recovery, themes, and live language switching.
+4. [AI development guidance: bundled CLI skills and application architecture/rules.](AI-Guidance)
 
 ## Add capabilities as needed
 
@@ -27,11 +28,14 @@ See the [command reference](Commands) for all options, defaults, supported combi
 | Create a default project | `xamlnexus new MyApp` |
 | Run for development | `xamlnexus run` |
 | Add an ordinary page | `xamlnexus page add Orders` |
+| Add a details/form page | `xamlnexus page add OrderDetails --kind details` |
 | Add a capability | `xamlnexus add sqlite` |
 | Preview component removal | `xamlnexus remove sqlite --dry-run` |
 | Preview a component update | `xamlnexus update sqlite --dry-run` |
+| Preview all component updates | `xamlnexus update --all --dry-run` |
 | Preview a scaffold upgrade | `xamlnexus upgrade --dry-run` |
 | Validate the project | `xamlnexus validate` |
+| Show maintenance status | `xamlnexus status` |
 | Diagnose the environment and integration | `xamlnexus doctor` |
 | Read help | `xamlnexus --help` |
 
@@ -47,3 +51,7 @@ Run project commands inside the generated project, or supply `--project`. Develo
 - [Generated-project release instructions](Application-Release): prepare installers, signing, and update assets. Use your generated project's own `RELEASING.md` and `eng/publishing/release.json` when publishing.
 
 All generated source and configuration can be customized. Content differences produce warnings; automatic removal or upgrades stop with a conflict when they cannot protect user changes. See the [product model](Product-Model).
+
+[List page template](List-Page): search, asynchronous loading, cancellation and replacing the data source.
+
+For business activation and unsaved-work guards, see [business pages](Page-Development#open-a-record-from-launch-arguments). Runtime details are in [application activation](Application-Activation) and [hybrid close protection](Hybrid-Close).

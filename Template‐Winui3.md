@@ -24,7 +24,7 @@ xamlnexus run
 | Navigation registration | `MyApp.UI/Navigation/` |
 | Service registration | `MyApp.UI/Modules/` |
 
-Use `xamlnexus page add Workspace` for a page and ViewModel. It creates an ordinary page scaffold, not business queries or forms. [Page development](Page-Development) explains the generated files and navigation integration.
+Use `xamlnexus page add Workspace` for a page and ViewModel. The default is a blank page; `--kind list|details|form` adds list, details, or form templates whose data sources you connect to business services. [Page development](Page-Development) explains the generated files and navigation integration.
 
 ## Optional capabilities
 
@@ -35,3 +35,7 @@ xamlnexus add sqlite
 ```
 
 For pure WinUI, `settings`, `sqlite`, `tray`, `updater`, and `editorconfig` are available as appropriate. `updater` depends on `settings` and requires your own update source. Read the [product model](Product-Model) for profiles and component boundaries, and the [architecture guide](Architecture) for runtime design.
+
+## Activation and shutdown
+
+Launch arguments can open registered business pages. Leave guards protect unsaved changes, synchronous page-entry failures roll back framework navigation state, and application shutdown awaits asynchronous service cleanup. See [application activation](Application-Activation), [navigation lifecycle](Navigation), and [module cleanup](Module-Lifecycle).
